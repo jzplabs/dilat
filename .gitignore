@@ -1,0 +1,19 @@
+# Build output (build.sh / test.sh)
+out/
+build/
+DerivedData/
+.build/
+*.dSYM/
+*.xcarchive
+
+# Swift module caches
+ModuleCache/
+*.swiftmodule
+*.swiftdeps
+
+# Release archives
+*.zip
+
+# macOS
+.DS_Store
+._*
